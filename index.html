@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rudraksh Pathak | Professional Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="profile-loader">RP</div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-code"></i> Rudraksh Pathak
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="typing-text">
+                    <h1>Hello, I'm <span class="gradient-text">Rudraksh Pathak</span></h1>
+                    <h2 class="dynamic-role">IT Enthusiast</h2>
+                </div>
+                <p class="hero-desc">Passionate about Computer Science | Learning DBMS, SQL, Data Structures & Web Development</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-profile">
+                <div class="profile-card">
+                    <div class="profile-img">
+    <img src="profile.jpeg" alt="" class="profile-photo">
+</div>
+                    <div class="profile-info">
+                        <h3>Rudraksh Pathak</h3>
+                        <p>Budaun, Uttar Pradesh</p>
+                        <div class="social-links">
+                            <a href="mailto:rudrakshpathak2403@gmail.com" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="tel:+919259300195" class="social-link">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-user"></i> About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a motivated and hardworking student with a strong interest in computer science and technology. I am currently learning subjects like <strong>DBMS</strong>, <strong>SQL</strong>, <strong>Data Structures</strong>, and <strong>Web Programming</strong>. I like to improve my technical knowledge and problem-solving skills.</p>
+                    <p>I am always eager to learn new technologies and enhance my practical skills. My goal is to build a strong career in the <strong>IT field</strong>.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="100">0</div>
+                        <span>Projects</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="4">0</div>
+                        <span>Skills</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="1">0</div>
+                        <span>Year Exp</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-cogs"></i> Skills
+            </h2>
+            <div class="skills-grid" id="skillsGrid">
+                <!-- Skills will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-trophy"></i> Achievements
+            </h2>
+            <div class="achievements-grid" id="achievementsGrid">
+                <!-- Achievements populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-project-diagram"></i> Projects
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database Management System</h3>
+                    <p>Created database projects using SQL and DBMS concepts</p>
+                    <div class="project-tech">
+                        <span>SQL</span>
+                        <span>DBMS</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3>Expense Tracker Excel</h3>
+                    <p>Developed Excel sheets for expense tracking and data management</p>
+                    <div class="project-tech">
+                        <span>Excel</span>
+                        <span>Data Analysis</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3>Data Structures Projects</h3>
+                    <p>Implemented various data structures algorithms and assignments</p>
+                    <div class="project-tech">
+                        <span>C Programming</span>
+                        <span>DSA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-envelope"></i> Get In Touch
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 9259300195</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>rudrakshpathak2403@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Budaun, Uttar Pradesh</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-user"></i>
+                        <span>Abhishek Pathak (Father)</span>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Rudraksh Pathak. Made with ❤️ in Budaun, UP.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
